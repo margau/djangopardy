@@ -35,7 +35,7 @@ jobs:
 
     - name: Build
       id: build-image
-      uses: https://github.com/redhat-actions/buildah-build@d62f37003d977386169475a0a9247992f3c50000 # main
+      uses: https://github.com/redhat-actions/buildah-build@5238cd4c452a8105346a7b411940367a562b64b0 # main
       with:
         containerfiles: |
           ./Containerfile
