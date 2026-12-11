@@ -35,7 +35,7 @@ jobs:
 
     - name: Build
       id: build-image
-      uses: https://github.com/redhat-actions/buildah-build@7bdef6ef369a931ab02b55ac6ef0165f08f21ae5 # main
+      uses: https://github.com/redhat-actions/buildah-build@fe349219661724c38ee6c7c550cf888f5516b32e # main
       with:
         containerfiles: |
           ./Containerfile
@@ -46,7 +46,7 @@ jobs:
     
     - name: Push
       if: github.ref == format('refs/heads/{0}', 'main') || startsWith(github.ref, 'refs/tags/') # only push on main branch or tags
-      uses: https://github.com/redhat-actions/push-to-registry@1dca3f7a5aebcc26dfcaaffaf2dc7c4277187f04 # main
+      uses: https://github.com/redhat-actions/push-to-registry@8574edeb4472e7345a0730cd12948183718000d3 # main
       with:
         image: ${{ steps.build-image.outputs.image }}
         tags: ${{ steps.build-image.outputs.tags }}
