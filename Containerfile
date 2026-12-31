@@ -1,7 +1,7 @@
 
 
 # Use a Python image with uv pre-installed
-FROM codeberg.org/margau/buildenv-uv:0.13.17@sha256:259d5547b7ff23f09b0f4d0510a1f10845ae3fd889e8f55e5c687f25c0fe597c
+FROM codeberg.org/margau/buildenv-uv:0.14.0@sha256:7035a329e309f9e62c8f8956d98faa1066ab62a9005ca1ea4688908112459c88
 
 # Install the project into `/app`
 WORKDIR /app
