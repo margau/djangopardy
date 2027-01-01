@@ -10,7 +10,7 @@ jobs:
   build-and-push-image:
     runs-on: docker-builder
     container: 
-      image: codeberg.org/margau/buildenv-container-builder:latest@sha256:6e39b8b1b1e2fec2910e581f0ab03137e123e9326fb955f521f13af94fc286dd
+      image: codeberg.org/margau/buildenv-container-builder:latest@sha256:ad63f4744444e191cfba370e956325e423b80bdf79911bc6fbfdc89443501fb3
     steps:
     - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
